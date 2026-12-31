@@ -1,19 +1,6 @@
 
-import {
-  LayoutDashboard,
-  Users,
-  GraduationCap,
-  CalendarCheck,
-  BookOpen,
-  ClipboardList,
-  Wallet,
-  Bell,
-  Search,
-  Menu,
-  ArrowUpRight,
-  Clock,
-  UserRound
-} from "lucide-react";
+import {  LayoutDashboard,  Users,  GraduationCap,  CalendarCheck,  BookOpen,  ClipboardList,  Wallet,  Bell,  Search,  Menu,  ArrowUpRight,  Clock,  UserRound} from "lucide-react";
+import { redirect } from "next/navigation";
 
 const stats = [
   {
@@ -179,6 +166,8 @@ export default function Home() {
               Here is an overview of your campus.
             </p>
           </div>
+          {redirect("/dashboard")}
+          
 
           {/* Statistics */}
           <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-5">
